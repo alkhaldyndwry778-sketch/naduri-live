@@ -1,0 +1,323 @@
+{
+  "settings": {
+    "subtitle": "تنقل بالأسهم واضغط OK لفتح القناة أو تفاصيل المباراة",
+    "notice": "",
+    "proxyUrl": "",
+    "autoMatches": true
+  },
+  "design": {
+    "accent": "#f59e0b",
+    "accent2": "#38bdf8"
+  },
+  "channels": [
+    {
+      "id": "ch_0",
+      "group": "الكأس",
+      "name": "الكأس 1",
+      "officialUrl": "https://www.alkass.net/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_1",
+      "group": "الكأس",
+      "name": "الكأس 2",
+      "officialUrl": "https://www.alkass.net/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_2",
+      "group": "الكأس",
+      "name": "الكأس 3",
+      "officialUrl": "https://www.alkass.net/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_3",
+      "group": "الكأس",
+      "name": "الكأس 4",
+      "officialUrl": "https://www.alkass.net/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_4",
+      "group": "الكأس",
+      "name": "الكأس 5",
+      "officialUrl": "https://www.alkass.net/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_5",
+      "group": "beIN Sports",
+      "name": "beIN Sports 1",
+      "officialUrl": "https://www.bein.com/",
+      "servers": [
+        "https://hls.buzworld.site/live3/master.m3u8",
+        "https://cdn.ylpkooralive.online/cdn/live3/master.m3u8",
+        "https://edge22.358598.ir.cdn.ir/hls2/bein1.m3u8"
+      ]
+    },
+    {
+      "id": "ch_6",
+      "group": "beIN Sports",
+      "name": "beIN Sports 2",
+      "officialUrl": "https://www.bein.com/",
+      "servers": [
+        "https://hls.buzworld.site/live4/current/720p.m3u8?run=managed-20261219T141511-ba5e4826",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_7",
+      "group": "beIN Sports",
+      "name": "beIN Sports 3",
+      "officialUrl": "https://www.bein.com/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_8",
+      "group": "beIN Sports",
+      "name": "beIN Sports 4",
+      "officialUrl": "https://www.bein.com/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_9",
+      "group": "beIN Sports",
+      "name": "beIN Sports 5",
+      "officialUrl": "https://www.bein.com/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_10",
+      "group": "beIN Sports",
+      "name": "beIN Sports 6",
+      "officialUrl": "https://www.bein.com/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_11",
+      "group": "beIN Sports",
+      "name": "beIN Sports 7",
+      "officialUrl": "https://www.bein.com/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_12",
+      "group": "beIN Sports",
+      "name": "beIN Sports 8",
+      "officialUrl": "https://www.bein.com/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_13",
+      "group": "SSC",
+      "name": "SSC 1",
+      "officialUrl": "https://shahid.mbc.net/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_14",
+      "group": "SSC",
+      "name": "SSC 2",
+      "officialUrl": "https://shahid.mbc.net/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_15",
+      "group": "SSC",
+      "name": "SSC 3",
+      "officialUrl": "https://shahid.mbc.net/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_16",
+      "group": "SSC",
+      "name": "SSC 4",
+      "officialUrl": "https://shahid.mbc.net/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_17",
+      "group": "SSC",
+      "name": "SSC 5",
+      "officialUrl": "https://shahid.mbc.net/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_18",
+      "group": "أبوظبي الرياضية",
+      "name": "أبوظبي الرياضية 1",
+      "officialUrl": "https://www.adtv.ae/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_19",
+      "group": "أبوظبي الرياضية",
+      "name": "أبوظبي الرياضية 2",
+      "officialUrl": "https://www.adtv.ae/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_20",
+      "group": "دبي الرياضية",
+      "name": "دبي الرياضية 1",
+      "officialUrl": "https://www.dmi.ae/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_21",
+      "group": "دبي الرياضية",
+      "name": "دبي الرياضية 2",
+      "officialUrl": "https://www.dmi.ae/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_22",
+      "group": "محلية وعربية",
+      "name": "الشارقة الرياضية",
+      "officialUrl": "https://www.smc.ae/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_23",
+      "group": "محلية وعربية",
+      "name": "السعودية الرياضية",
+      "officialUrl": "https://www.ksa-sports.com/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_24",
+      "group": "محلية وعربية",
+      "name": "العراقية الرياضية",
+      "officialUrl": "https://imn.iq/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_25",
+      "group": "محلية وعربية",
+      "name": "البحرين الرياضية",
+      "officialUrl": "https://www.bna.bh/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_26",
+      "group": "محلية وعربية",
+      "name": "الكويت الرياضية",
+      "officialUrl": "https://www.media.gov.kw/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "ch_27",
+      "group": "محلية وعربية",
+      "name": "عُمان الرياضية",
+      "officialUrl": "https://part.gov.om/",
+      "servers": [
+        "",
+        "",
+        ""
+      ]
+    }
+  ],
+  "matches": []
+}
